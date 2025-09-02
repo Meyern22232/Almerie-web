@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Parisienne&display=swap');
+
+html {
+    font-family: 'Lato', Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center center;
+    background-color: #f1eeff;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: lightgray;
+    height: 200px;
+    margin: auto;
+    width: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+header > nav {
+    display: flex;
+    margin-left: 100px;
+    color: #404b50;
+    font-size: 2rem;
+    max-width: 1200px;
+    gap: 25px;
+}
+
+.logo {
+    width: 100px;
+    height: 150px;
+}
+
+#contenedor {
+    width: 1200px;
+    height: 1900px;
+    margin: auto;
+    background-color: white;
+    border-radius: 10px;
+}
+
+#descubri {
+    width: 1000px;
+    margin: auto;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+#img > img {
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+#adventure > img {
+    display: block;
+    transform: scale(1);
+    transition: transform 200ms ease-out;
+    height: 400px;
+    width: 900px;
+    margin: 50px auto 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 0 30px black;
+}
+
+#adventure > img:hover {
+    transform: scale(1.015);
+}
+
+.fragan {
+    background-color: lightgray;
+    width: 1200px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    font-size: 25px;
+    margin-top: 50px;
+    color: #404b50;
+    border-radius: 10px;
+}
+
+.productcont {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 1000px;
+    margin: auto;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.prod {
+    text-decoration: none;
+}
+
+.prod:visited {
+    text-decoration: none;
+    color: inherit;
+}
+
+#ofertas > img {
+    border-radius: 10px;
+    transform: scale(1);
+    transition: transform 200ms ease-out;
+    box-shadow: 0 0px 30px black;
+    height: 230px;
+    width: 1100px;
+    display: block;
+    margin: 50px auto 0 auto;
+}
+
+#ofertas > img:hover {
+    transform: scale(1.015);
+}
+
+.productcaja {
+    background-color: lightgray;
+    border-radius: 10px;
+    box-shadow: 0 0px 30px black;
+    height: 320px;
+    width: 313.33px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: background-color 300ms ease, transform 200ms ease-out;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.productcaja > img {
+    border-radius: 10px;
+    transition: opacity 300ms ease;
+    height: auto;
+    max-width: 100%;
+}
+
+.productcaja .hover {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    line-height: 1.4;
+    opacity: 0;
+    max-width: 90%;
+}
+
+.titulo {
+    font-weight: 700;
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #404b50;
+}
+
+.titulo:hover {
+    color: #294a58;
+}
+
+.subtitulo {
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.detalle {
+    font-weight: 500;
+}
+
+.nuevo {
+    font-weight: 500;
+    color: red;
+}
+
+.precio {
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.productcaja:hover {
+    background-color: #14242b;
+    transform: scale(1.015);
+}
+
+.productcaja:hover img {
+    opacity: 0;
+}
+
+.productcaja:hover .hover {
+    opacity: 1;
+}
+
+.nav {
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav:visited {
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav:hover {
+    color: #14242b;
+}
+
+footer#mails {
+    background-color: lightgray;
+    width: 1200px;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+    gap: 15px;
+    font-size: 20px;
+    color: #404b50;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.constr {
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    display: flex;
+    font-size: 50px;
+    color: #404b50;
+    text-align: center;
+    padding: 20px;
+}
+
+#redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+#insta {
+    margin-right: 10px;
+}
